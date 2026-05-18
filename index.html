@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Зерно & Тепло — Specialty Coffee</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Lato', sans-serif; background: #f5f0e8; color: #1a0e00; }
+
+    nav { background: #1a0e00; padding: 18px 40px; display: flex; justify-content: space-between; align-items: center; }
+    .nav-logo { font-family: 'Playfair Display', serif; font-size: 22px; color: #f5e6c8; }
+    .nav-links { display: flex; gap: 28px; list-style: none; }
+    .nav-links a { font-size: 13px; color: #b89a72; text-decoration: none; letter-spacing: 1px; text-transform: uppercase; }
+    .nav-links a:hover { color: #c8a46e; }
+
+    .hero { background: #1a0e00; color: #f5e6c8; padding: 100px 40px; text-align: center; }
+    .hero-tag { font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #c8a46e; margin-bottom: 20px; }
+    .hero h1 { font-family: 'Playfair Display', serif; font-size: 56px; font-weight: 700; margin-bottom: 16px; line-height: 1.15; }
+    .hero p { font-size: 18px; color: #b89a72; margin-bottom: 36px; font-weight: 300; line-height: 1.7; }
+    .btn { display: inline-block; background: #c8a46e; color: #1a0e00; font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; padding: 16px 36px; border-radius: 2px; text-decoration: none; }
+    .btn:hover { background: #b8905e; }
+
+    section { padding: 72px 40px; max-width: 960px; margin: 0 auto; }
+    .section-title { font-family: 'Playfair Display', serif; font-size: 34px; font-weight: 500; margin-bottom: 8px; }
+    .section-sub { font-size: 15px; color: #7a6a52; margin-bottom: 40px; font-weight: 300; }
+
+    .menu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 20px; }
+    .menu-card { background: #fff; border: 1px solid #e8dcc8; border-radius: 8px; padding: 28px 20px; text-align: center; }
+    .menu-icon { font-size: 36px; margin-bottom: 12px; }
+    .menu-name { font-family: 'Playfair Display', serif; font-size: 17px; margin-bottom: 6px; }
+    .menu-price { font-size: 14px; color: #c8a46e; font-weight: 700; }
+    .menu-desc { font-size: 13px; color: #7a6a52; margin-top: 8px; line-height: 1.6; }
+
+    .about-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px; }
+    .about-item { display: flex; gap: 16px; }
+    .about-icon { width: 48px; height: 48px; background: #f5e6c8; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 22px; }
+    .about-item h3 { font-family: 'Playfair Display', serif; font-size: 17px; margin-bottom: 6px; }
+    .about-item p { font-size: 14px; color: #7a6a52; line-height: 1.7; }
+
+    footer { background: #1a0e00; color: #b89a72; padding: 48px 40px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 24px; }
+    .footer-logo { font-family: 'Playfair Display', serif; font-size: 24px; color: #f5e6c8; margin-bottom: 6px; }
+    .footer-tagline { font-size: 13px; color: #7a6a52; }
+    .footer-info { font-size: 14px; text-align: right; line-height: 2; }
+
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 36px; }
+      nav { padding: 16px 20px; }
+      section { padding: 48px 20px; }
+      .footer-info { text-align: left; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">Зерно & Тепло</div>
+  <ul class="nav-links">
+    <li><a href="#menu">Меню</a></li>
+    <li><a href="#about">О нас</a></li>
+    <li><a href="#contacts">Контакты</a></li>
+  </ul>
+</nav>
+
+<div class="hero">
+  <div class="hero-tag">Авторская кофейня · Москва</div>
+  <h1>Зерно & Тепло</h1>
+  <p>Specialty-кофе, домашняя выпечка<br>и уютная атмосфера в самом сердце города</p>
+  <a href="#contacts" class="btn">Забронировать столик</a>
+</div>
+
+<section id="menu">
+  <h2 class="section-title">Наше меню</h2>
+  <p class="section-sub">Зёрна из Эфиопии, Колумбии и Бразилии — обжарка каждую неделю</p>
+  <div class="menu-grid">
+    <div class="menu-card">
+      <div class="menu-icon">☕</div>
+      <div class="menu-name">Эспрессо</div>
+      <div class="menu-price">150 ₽</div>
+      <div class="menu-desc">Насыщенный, с ореховым послевкусием</div>
+    </div>
+    <div class="menu-card">
+      <div class="menu-icon">🥛</div>
+      <div class="menu-name">Капучино</div>
+      <div class="menu-price">220 ₽</div>
+      <div class="menu-desc">Бархатная молочная пена, идеальный баланс</div>
+    </div>
+    <div class="menu-card">
+      <div class="menu-icon">🍵</div>
+      <div class="menu-name">Флэт уайт</div>
+      <div class="menu-price">240 ₽</div>
+      <div class="menu-desc">Двойной шот, нежная текстура молока</div>
+    </div>
+    <div class="menu-card">
+      <div class="menu-icon">🥐</div>
+      <div class="menu-name">Круассан</div>
+      <div class="menu-price">180 ₽</div>
+      <div class="menu-desc">Свежая выпечка каждое утро</div>
+    </div>
+  </div>
+</section>
+
+<section id="about" style="background: #fff; max-width: 100%; padding: 72px 40px;">
+  <div style="max-width: 960px; margin: 0 auto;">
+    <h2 class="section-title">Почему выбирают нас</h2>
+    <p class="section-sub">Мы варим кофе с 2019 года</p>
+    <div class="about-grid">
+      <div class="about-item">
+        <div class="about-icon">🏆</div>
+        <div>
+          <h3>Specialty-зёрна</h3>
+          <p>Работаем напрямую с фермерами, обжариваем сами раз в неделю</p>
+        </div>
+      </div>
+      <div class="about-item">
+        <div class="about-icon">❤️</div>
+        <div>
+          <h3>Домашняя атмосфера</h3>
+          <p>Уютное пространство без лишнего шума — для работы и отдыха</p>
+        </div>
+      </div>
+      <div class="about-item">
+        <div class="about-icon">🕐</div>
+        <div>
+          <h3>Каждый день</h3>
+          <p>Открыты с 8:00 до 22:00, включая выходные и праздники</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="contacts">
+  <div>
+    <div class="footer-logo">Зерно & Тепло</div>
+    <div class="footer-tagline">Specialty coffee · С любовью с 2019</div>
+  </div>
+  <div class="footer-info">
+    ул. Пятницкая, 18, Москва<br>
+    +7 (495) 123-45-67<br>
+    Пн–Вс: 8:00 – 22:00
+  </div>
+</footer>
+
+</body>
+</html>
